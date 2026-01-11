@@ -1,0 +1,27 @@
+<!-- Date Pipe -->
+<p>Unformatted  {{toDate}}</p>
+<p>Formatted  {{toDate|date}}</p>
+<p>Formatted  {{toDate|date:'medium'}}</p>
+<p>Formatted  {{toDate|date:'short'}}</p>
+<p>Formatted  {{toDate|date:'fullDate'}}</p>
+<p>Formatted  {{toDate|date:'longDate'}}</p>
+
+<!-- Slice Pipe -->
+<p>Text: {{text}}</p>
+<p>Sliced Text: {{text|slice:0:4}}</p>
+<ul>
+    <li *ngFor="let item of items|slice:0:3">{{item}}</li>
+</ul>
+
+<!-- UpperCase & LowerCase Pipe-->
+<p>{{text|uppercase}}</p>
+<p>{{text|lowercase}}</p>
+
+
+<!-- Currency Pipe -->
+ <p>Price Without Formatting: {{price}}</p>
+ <p>Price With Formatting{{price|currency}}</p>
+ <p>Indian Currency {{price|currency:'INR'}}</p>
+
+ 
+

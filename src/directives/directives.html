@@ -1,0 +1,24 @@
+<h2>Fruits List</h2>
+<ul>
+  <li *ngFor="let fruit of fruits">{{fruit}}</li>
+</ul>
+<h2>First and Last Example</h2>
+<ul>
+  <li *ngFor="let fruit of fruits;let isFirst=first;let isLast=last">
+    <strong *ngIf="isFirst">First:</strong>
+    <strong *ngIf="isLast">Last:</strong>
+    {{fruit}}
+  </li> 
+</ul>
+<h2>Odd and Even Examples</h2>
+<ul>
+  <li *ngFor="let fruit of fruits;let isEven=even;let isOdd=odd" [ngClass]="{'even-item':isEven,'odd-item':isOdd}">
+    {{fruit}}
+  </li> 
+</ul>
+
+<input type="checkbox" [(ngModel)]="showMe">
+<p *ngIf="showMe">Can you see me?</p>
+
+<input type="checkbox" [(ngModel)]="applyRed">
+<p [ngClass]="{'primary':applyRed}">This is Primary</p>
